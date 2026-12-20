@@ -43,7 +43,8 @@ Raise the price after the first 2–3 sales, e.g. A$250 and then A$400 with a po
 | `research/first-five-prospects.md` | Prospects, reasons, pitches, prices, follow-ups |
 | `tracker/prospects.csv` | Customer tracker (opens in Numbers/Sheets) |
 | `tracker/finance.csv` | Revenue, expenses and profit, tracked separately |
-| `demos/patels-mowing/index.html` | First demo website concept (not published) |
+| `demos/<prospect>/index.html` | Demo website concepts for all five prospects (not published) |
+| `demos/build.py` | Rebuilds every demo from the facts in one file (`python3 demos/build.py`) |
 
 ## 5. How we work
 
